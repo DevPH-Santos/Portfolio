@@ -6,6 +6,8 @@ const Projetos = () => {
 
         { nome: "Etech", imagem: "./etech.png", descricao: "Site institucional de uma escola virtual chamada Etech.", tecnologias: "HTML5, CSS3 e JS", repositorio: "https://github.com/DevPH-Santos/Etech" },
 
+        { nome: "Portfólio", imagem: "./portfolio-mockup.png", descricao: "Portfólio em React para apresentar meus projetos, habilidades e experiências como Desenvolvedor Full Stack.", tecnologias: "React e CSS3", repositorio: "https://github.com/DevPH-Santos/Portfolio" },
+
         { nome: "Blog Android", imagem: "./blog-Android.png", descricao: "Site feito para aprendizado durante curso de HTML e CSS do Curso em Video.", tecnologias: "HTML5 e CSS3", repositorio: "https://github.com/DevPH-Santos/Blog-Android" },
 
         { nome: "Pizzaria Delícia", imagem: "./pizzaria.png", descricao: "É uma página que tem o objetivo de apresentar a Pizzaria e fazer pedidos através de um formulário.", tecnologias: "React JS e Bootstrap", repositorio: "https://github.com/DevPH-Santos/Pizzaria-Delicia" },
