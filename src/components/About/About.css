@@ -1,0 +1,35 @@
+.aboutMe{
+    width: 100%;
+    padding: 50px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff66;
+}
+
+.aboutMe .texts{
+    width: 960px;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    gap: 30px;
+}
+
+.aboutMe .texts h2{
+    margin-bottom: 20px;
+}
+
+.aboutMe .texts p{
+    line-height: 1.625;
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--cinza);
+}
+
+@media screen and (max-width: 768px) {
+
+    .aboutMe .texts{
+        flex-direction: column;
+    }
+
+}

@@ -1,0 +1,15 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  
+  <!-- Fundo ocupando a SVG inteira -->
+  <rect x="0" y="0" width="200" height="200" rx="16" fill="#c8cdce" opacity="0.1"/>
+
+  <!-- Grupo centralizado -->
+  <g fill="#20bfdf" font-family="Arial, sans-serif" font-size="70" font-weight="bold"
+     text-anchor="middle" dominant-baseline="middle">
+
+    <!-- Símbolo </> centralizado -->
+    <text x="100" y="100">&lt;/&gt;</text>
+
+  </g>
+
+</svg>

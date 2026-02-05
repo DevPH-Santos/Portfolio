@@ -1,0 +1,111 @@
+.projetosContent {
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    width: 100%;
+    padding: 80px 16px;
+}
+
+.header-projetos-content {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 12px;
+    flex-direction: column;
+}
+
+.projetos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    gap: 20px;
+    flex-wrap: wrap;
+    max-width: 100%;
+}
+
+.projeto {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: column;
+    border-radius: 15px;
+    width: 452px;
+    height: 415px;
+    overflow: hidden;
+    transition: var(--transition);
+}
+
+.projeto:hover {
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
+}
+
+.projeto:hover img {
+    transform: scale(1.05);
+}
+
+.projeto img {
+    border-radius: 15px 15px 0 0;
+    width: 100%;
+    height: 253px;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.informationsApp {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 24px;
+    gap: 10px;
+}
+
+.informationsApp .header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.informationsApp .header h3 {
+    font-size: 20px;
+}
+
+.informationsApp .header span {
+    color: var(--primaria);
+    background-color: #20BFDB1A;
+    padding: 4px 8px;
+    font-size: 12px;
+    border-radius: 5px;
+}
+
+.informationsApp .descricao {
+    margin-bottom: 16px;
+    font-size: 14px;
+    color: var(--cinza);
+}
+
+.informationsApp .verProjeto {
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--fonte);
+    font-weight: 700;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.informationsApp .verProjeto:hover {
+    color: var(--primaria);
+}
+
+.informationsApp .verProjeto span {
+    font-size: 14px;
+    font-weight: normal;
+}
