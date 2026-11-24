@@ -47,9 +47,10 @@ const Habilidades = () => {
                     <div className="habilidades">
 
                         <span>SQL</span>
-                        <span>Java (estudando)</span>
                         <span>MySQL</span>
                         <span>SQLServer</span>
+                        <span>PostgresQL</span>
+                        <span>Node.js</span>
                         <span>C#</span>
 
                     </div>
